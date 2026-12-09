@@ -20,31 +20,30 @@ Other commands: `npm run build` (production build to `dist/`), `npm run preview`
 
 ## Publish on GitHub Pages
 
-One-time setup:
+Code: https://github.com/ShubhamRam1718/CABZY
+Live site: https://shubhamram1718.github.io/CABZY/
 
-1. Create an **empty** repository named `velora-chauffeurs` on github.com (no README, no .gitignore).
-   If you use another name, change `base` in `vite.config.js` to `'/your-repo-name/'`.
-2. Connect this folder to it and push the code (replace `YOUR-USERNAME`):
+To publish changes:
 
 ```powershell
-git remote add origin https://github.com/YOUR-USERNAME/velora-chauffeurs.git
+git add .
 ```
 
 ```powershell
-git push -u origin main
+git commit -m "what changed"
 ```
 
-3. Build and publish the site to the `gh-pages` branch:
+```powershell
+git push
+```
 
 ```powershell
 npm run deploy
 ```
 
-4. On GitHub: **Settings → Pages → Source: Deploy from a branch**, pick `gh-pages` and `/ (root)`, and save.
-
-After a minute or two the site will be live at `https://YOUR-USERNAME.github.io/velora-chauffeurs/`.
-
-Every update afterwards: `git add .`, `git commit -m "what changed"`, `git push`, then `npm run deploy`.
+`npm run deploy` builds the site and pushes it to the `gh-pages` branch, which GitHub Pages serves
+(Settings → Pages → Deploy from a branch → `gh-pages` / root). If the repo is ever renamed, change `base` in
+`vite.config.js` to match the new name; it's case-sensitive.
 
 ## Where things are
 
