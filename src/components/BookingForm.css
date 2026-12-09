@@ -1,0 +1,23 @@
+.booking { margin-top: -62px; position: relative; z-index: 2; background: white; padding: 26px; box-shadow: 0 15px 50px #071b3218; border-top: 3px solid var(--gold); }
+.booking h2 { font: 600 23px Georgia; color: var(--navy); margin: 0 0 18px; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+.field label { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; color: #687787; margin-bottom: 7px; }
+.field input, .field select { width: 100%; height: 44px; padding: 0 10px; border: 1px solid #dfe4e8; background: #fbfcfd; }
+.span2 { grid-column: span 2; }
+.triprad { display: flex; gap: 15px; flex-wrap: wrap; font-size: 12px; }
+.triprad label { display: inline !important; text-transform: none !important; letter-spacing: 0 !important; }
+.triprad input { width: auto; height: auto; }
+.bottom { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-top: 17px; }
+.msg { font-size: 12px; color: #23744d; margin-top: 9px; }
+
+@media (max-width: 850px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 650px) {
+  .booking { padding: 20px 14px; }
+  .grid { gap: 10px; }
+  .field input, .field select { font-size: 12px; }
+  .bottom { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 380px) {
+  .grid { grid-template-columns: 1fr; }
+  .span2 { grid-column: span 1; }
+}

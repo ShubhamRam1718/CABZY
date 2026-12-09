@@ -1,0 +1,15 @@
+header { height: 76px; background: white; position: sticky; top: 0; z-index: 10; box-shadow: 0 3px 18px #071b3212; }
+.nav { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+.logo { font-size: 27px; font-weight: 900; letter-spacing: 2px; color: var(--navy); }
+.logo span { color: var(--gold); }
+nav { display: flex; gap: 25px; font-size: 12px; font-weight: bold; }
+nav a:hover { color: #a77f37; }
+.nav .btn { padding: 12px 17px; }
+.menu { display: none; background: none; border: 0; font-size: 25px; cursor: pointer; }
+
+@media (max-width: 850px) { nav { gap: 12px; } }
+@media (max-width: 650px) {
+  .menu { display: block; }
+  nav { display: none; position: absolute; top: 76px; left: 0; right: 0; background: white; padding: 22px; box-shadow: 0 10px 20px #071b3215; flex-direction: column; }
+  nav.show { display: flex; }
+}

@@ -1,0 +1,12 @@
+.hero { min-height: 610px; color: white; display: flex; align-items: center; background: linear-gradient(90deg, #06172bf0 0%, #06172ba8 54%, #06172b20 100%), var(--hero-img, linear-gradient(135deg, #0b2440, #2a4f78)) center/cover; }
+.hero .wrap { padding: 90px 0 130px; }
+.hero h1 { font: 600 clamp(43px, 6vw, 72px)/1.08 Georgia, serif; margin: 18px 0; }
+.hero p { max-width: 560px; line-height: 1.8; color: #e0e6ec; font-size: 15px; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 27px; }
+
+@media (max-width: 650px) {
+  .hero { min-height: 580px; background-position: 60% center; }
+  .hero .wrap { padding: 65px 0 110px; }
+  .hero h1 { font-size: 47px; }
+  .hero p { font-size: 13px; }
+}

@@ -1,0 +1,27 @@
+/* Global styles, recreated from the live Cabzy site */
+:root {
+  --navy: #071b32;
+  --gold: #c9a45c;
+  --ink: #1b2a3a;
+  --muted: #6b7785;
+  --cream: #f7f6f2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); }
+a { text-decoration: none; color: inherit; }
+
+.wrap { width: min(1160px, calc(100% - 36px)); margin: auto; }
+.gold { color: var(--gold); }
+.ey { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); font-weight: bold; }
+
+.btn { display: inline-block; background: var(--gold); color: var(--navy); padding: 14px 21px; border: 0; font-weight: bold; font-size: 12px; cursor: pointer; border-radius: 2px; }
+.btn.dark { background: var(--navy); color: white; }
+.btn.line { background: transparent; color: white; border: 1px solid #ffffff80; }
+
+.section { padding: 78px 0; }
+.tint { background: var(--cream); }
+.head { max-width: 650px; margin-bottom: 32px; }
+.head h2, .about h2, .contact h2 { font: 600 clamp(32px, 4vw, 46px)/1.12 Georgia, serif; color: var(--navy); margin: 12px 0; }
+.head p, .about p, .contact p { font-size: 13px; color: var(--muted); line-height: 1.8; }
+.hint { font-size: 11px; color: #83909d; }
