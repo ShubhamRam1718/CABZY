@@ -1,8 +1,8 @@
 // All site text and settings in one place.
 
-export const WHATSAPP_NUMBER = '917715095487'
-export const PHONE_DISPLAY = '+91 77150 95487'
-export const PHONE_LINK = 'tel:+917715095487'
+export const WHATSAPP_NUMBER = '919628600122'
+export const PHONE_DISPLAY = '+91 96286 00122'
+export const PHONE_LINK = 'tel:+919628600122'
 export const HELLO_MESSAGE = 'Hello Cabzy, I would like to enquire about a car rental.'
 
 export const waLink = (message) =>
